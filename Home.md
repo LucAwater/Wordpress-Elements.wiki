@@ -1,5 +1,5 @@
 Content elements:
-* Hero
+* 
 * Text
 * Image
 * Video
