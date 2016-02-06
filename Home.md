@@ -6,3 +6,5 @@ Content elements:
 * Grid(primary)
 * Grid(secondary)
 * Slider
+
+hero element
