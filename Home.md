@@ -1,5 +1,5 @@
 Content elements:
-* 
+* [Hero](#hero-element)
 * Text
 * Image
 * Video
