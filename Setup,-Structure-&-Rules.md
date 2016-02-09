@@ -4,10 +4,10 @@ Levels of WordPress Elements:
 3. Elements in theme
 4. Basic page structure setup
 
-**Basic WordPress setup**
+###Basic WordPress setup
 This means everything outside of the theme
 
-**Basic page structure setup**
+###Basic page structure setup
 header
 main
 footer
