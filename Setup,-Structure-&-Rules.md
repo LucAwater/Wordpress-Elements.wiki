@@ -8,9 +8,7 @@ Levels of WordPress Elements:
 This means everything outside of the theme
 
 ###Basic page structure setup
-header
-main
-footer
+header | main | footer
 
-Elements live within the main tag
-Each element can be placed anywhere within this tag
+* Elements live within the main tag
+* Each element can be placed anywhere within this tag
